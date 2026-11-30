@@ -1,0 +1,571 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ZAD Mobile POS — تطبيق كاشير ونقطة بيع للمحلات التجارية</title>
+<meta name="description" content="ZAD Mobile POS هو تطبيق كاشير ونقطة بيع احترافي للمحلات التجارية يعمل بدون إنترنت، ويدعم قراءة الباركود وطباعة الفواتير وإدارة المخزون والمبيعات والتقارير. مناسب للبقالات والملابس والمطاعم في الجزائر وباقي الدول العربية.">
+<meta name="theme-color" content="#0a0e27">
+<meta name="keywords" content="كاشير, نقطة بيع, تطبيق كاشير, POS تطبيق, تسيير المحلات التجارية, ادارة المخزون, برنامج فواتير, تطبيق باركود, برنامج نقطة بيع عربي, تطبيق كاشير للدول العربية, الجزائر العاصمة, وهران, قسنطينة, عنابة, باتنة, سطيف, بليدة, تلمسان, بجاية, بسكرة, مستغانم, سيدي بلعباس, بشار, تيارت, الشلف, ورقلة, غرداية, جيجل, سكيكدة, البويرة, تبسة, تيزي وزو, المسيلة, معسكر, برج بوعريريج, الأغواط, خنشلة, تندوف, أدرار, الوادي, الطارف, تيسمسيلت, سوق أهراس, ميلة, عين الدفلى, النعامة, عين تموشنت, غليزان, البيض, الجلفة, أم البواقي, تيبازة, بومرداس, المدية, قالمة, الديوان, إليزي, تمنراست, وهاد الدين, برج باجي مختار, بني عباس, تيميمون, الميغير, أولاد جلال, المنيعة, تقرت, جانت, تندوف">
+<link rel="canonical" href="https://tarikesahihe-hub.github.io/zad-landing/">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="ar_AR">
+<meta property="og:title" content="ZAD Mobile POS — تطبيق كاشير ونقطة بيع للمحلات التجارية">
+<meta property="og:description" content="تطبيق كاشير ونقطة بيع احترافي يعمل بدون إنترنت لأندرويد وWindows، مناسب لكل الدول العربية — رخصة مدى الحياة بدون اشتراك. خصم 50%.">
+<meta property="og:url" content="https://tarikesahihe-hub.github.io/zad-landing/">
+<meta name="twitter:card" content="summary">
+<meta property="og:image" content="https://tarikesahihe-hub.github.io/zad-landing/og-image.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta property="og:image" content="https://tarikesahihe-hub.github.io/zad-landing/og-image.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="ZAD Mobile POS — كاشير ونقطة بيع بدون إنترنت">
+<meta name="twitter:description" content="تطبيق كاشير لأندرويد وWindows لكل الدول العربية، رخصة مدى الحياة، خصم 50%.">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "SoftwareApplication",
+  "name": "ZAD Mobile POS",
+  "operatingSystem": "Android, Windows",
+  "applicationCategory": "BusinessApplication",
+  "description": "تطبيق كاشير ونقطة بيع احترافي يعمل بدون إنترنت لأندرويد وWindows، يدعم الباركود وطباعة الفواتير وإدارة المخزون، موجه للتجار فـ الدول العربية.",
+  "offers": {
+    "@type": "AggregateOffer",
+    "lowPrice": "5",
+    "highPrice": "15",
+    "priceCurrency": "USD"
+  },
+  "inLanguage": "ar"
+}
+</script>
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;900&family=Tajawal:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    font-family: 'Cairo', 'Tajawal', sans-serif;
+    background: #0a0e27;
+    color: #e8ecf4;
+    line-height: 1.8;
+    position: relative;
+    overflow-x: hidden;
+  }
+  .stars, .stars2 {
+    position: fixed;
+    top: 0; left: 0;
+    width: 100%; height: 100%;
+    pointer-events: none;
+    z-index: 0;
+  }
+  .stars {
+    background-image:
+      radial-gradient(2px 2px at 20px 30px, #ffffff, transparent),
+      radial-gradient(2px 2px at 60px 90px, #ffffff, transparent),
+      radial-gradient(1px 1px at 100px 50px, #ffffff, transparent),
+      radial-gradient(1px 1px at 140px 110px, #ffffff, transparent),
+      radial-gradient(2px 2px at 180px 30px, #ffffff, transparent);
+    background-repeat: repeat;
+    background-size: 220px 220px;
+    opacity: 0.55;
+    animation: driftStars 70s linear infinite;
+  }
+  .stars2 {
+    background-image:
+      radial-gradient(1.5px 1.5px at 40px 60px, #7C3AED, transparent),
+      radial-gradient(1.5px 1.5px at 110px 20px, #2F54EB, transparent),
+      radial-gradient(2px 2px at 160px 110px, #ffffff, transparent),
+      radial-gradient(1px 1px at 200px 70px, #7C3AED, transparent);
+    background-repeat: repeat;
+    background-size: 320px 320px;
+    opacity: 0.45;
+    animation: driftStars 110s linear infinite reverse;
+  }
+  @keyframes driftStars {
+    from { background-position: 0 0; }
+    to { background-position: -1200px 700px; }
+  }
+  header, main, footer { position: relative; z-index: 1; }
+  header {
+    background: linear-gradient(135deg, #12173a, #1b1450);
+    padding: 40px 20px 10px;
+    text-align: center;
+  }
+  main { max-width: 760px; margin: 0 auto; padding: 20px 20px 30px; }
+
+  .offer-countdown-box {
+    background: linear-gradient(135deg, #1a1f4a, #241a5e);
+    border: 2px solid #7C3AED;
+    border-radius: 18px;
+    padding: 22px 12px;
+    text-align: center;
+    margin-bottom: 22px;
+    box-shadow: 0 8px 28px rgba(124,58,237,0.35);
+  }
+  .offer-title {
+    color: #ffffff;
+    background: linear-gradient(135deg, #2F54EB, #7C3AED);
+    display: inline-block;
+    padding: 8px 18px;
+    border-radius: 20px;
+    font-weight: 700;
+    font-size: 1em;
+    margin-bottom: 16px;
+  }
+  .countdown-title {
+    color: #c9b6ff;
+    font-weight: 700;
+    font-size: 1.05em;
+    margin-bottom: 14px;
+  }
+  .countdown-timer {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 6px;
+  }
+  .countdown-unit {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    background: #0a0e27;
+    border-radius: 10px;
+    padding: 10px 8px;
+    min-width: 58px;
+  }
+  .countdown-unit span {
+    font-size: 2.3em;
+    font-weight: 900;
+    color: #ffffff;
+    line-height: 1;
+    font-variant-numeric: tabular-nums;
+  }
+  .countdown-unit small {
+    color: #9fb3d9;
+    font-size: 0.72em;
+    margin-top: 4px;
+  }
+  .countdown-sep {
+    font-size: 2em;
+    font-weight: 900;
+    color: #7C3AED;
+  }
+
+  .app-name-block {
+    text-align: center;
+    margin-bottom: 22px;
+  }
+  .app-name-block h1 {
+    font-size: 1.7em;
+    color: #ffffff;
+    margin-bottom: 8px;
+  }
+  .app-tagline {
+    color: #9fb3d9;
+    font-size: 0.95em;
+  }
+
+  .cta {
+    display: block;
+    text-align: center;
+    background: linear-gradient(135deg, #2F54EB, #7C3AED);
+    color: #fff;
+    text-decoration: none;
+    padding: 18px 20px;
+    border-radius: 14px;
+    font-size: 1.15em;
+    font-weight: 700;
+    margin: 14px 0;
+    box-shadow: 0 6px 20px rgba(124,58,237,0.35);
+  }
+  .cta:active { transform: scale(0.98); }
+  .blink-icon {
+    display: inline-block;
+    animation: blinkIcon 1.1s ease-in-out infinite;
+  }
+  @keyframes blinkIcon {
+    0%, 100% { opacity: 1; transform: scale(1); }
+    50% { opacity: 0.4; transform: scale(1.15); }
+  }
+
+  .share-btn {
+    display: block;
+    width: 100%;
+    background: transparent;
+    border: 2px solid #7C3AED;
+    color: #c9b6ff;
+    padding: 14px 20px;
+    border-radius: 14px;
+    font-size: 1.05em;
+    font-weight: 700;
+    font-family: inherit;
+    cursor: pointer;
+    margin: 6px 0 22px;
+  }
+  .share-btn:active { transform: scale(0.98); }
+  .remaining-hint {
+    text-align: center;
+    color: #6fcf97;
+    font-size: 0.85em;
+    font-weight: 600;
+    margin: -6px 0 14px;
+  }
+
+  .intro {
+    background: #151b2b;
+    border-radius: 16px;
+    padding: 24px;
+    margin-bottom: 24px;
+    border: 1px solid #2a3550;
+  }
+  .trial-badge {
+    text-align: center;
+    color: #6fcf97;
+    font-weight: 700;
+    margin-bottom: 10px;
+  }
+  .warn-box {
+    background: #241a4a;
+    border-right: 4px solid #7C3AED;
+    border-radius: 10px;
+    padding: 16px;
+    margin: 20px 0;
+    font-size: 0.95em;
+  }
+  section { margin: 34px 0; }
+  section h2 {
+    color: #c9b6ff;
+    font-size: 1.3em;
+    margin-bottom: 16px;
+    border-bottom: 2px solid #2a3550;
+    padding-bottom: 8px;
+  }
+  ul.features { list-style: none; }
+  ul.features li {
+    background: #151b2b;
+    border: 1px solid #2a3550;
+    border-radius: 10px;
+    padding: 14px 16px;
+    margin-bottom: 10px;
+  }
+  ul.features li strong { color: #6fcf97; }
+  .chips { display: flex; flex-wrap: wrap; gap: 8px; }
+  .chip {
+    background: #1a2136;
+    border: 1px solid #2a3550;
+    color: #9fb3d9;
+    padding: 8px 14px;
+    border-radius: 20px;
+    font-size: 0.9em;
+  }
+  ol.steps { padding-right: 20px; }
+  ol.steps li { margin-bottom: 14px; }
+  .pricing {
+    display: flex;
+    gap: 16px;
+    flex-wrap: wrap;
+  }
+  .price-card {
+    flex: 1;
+    min-width: 140px;
+    background: #151b2b;
+    border: 2px solid #2a3550;
+    border-radius: 14px;
+    padding: 20px;
+    text-align: center;
+  }
+  .price-card .amount {
+    font-size: 1.8em;
+    font-weight: 900;
+    color: #c9b6ff;
+    margin: 10px 0;
+  }
+  .price-card .old-price {
+    text-decoration: line-through;
+    color: #6a7590;
+    font-size: 0.9em;
+  }
+  .price-card .intl {
+    color: #9fb3d9;
+    font-size: 0.8em;
+    margin-top: 4px;
+  }
+  .price-card .mid-price {
+    text-decoration: line-through;
+    color: #9fb3d9;
+    font-size: 0.85em;
+    margin-top: 2px;
+  }
+  .price-card .badge-100 {
+    color: #6fcf97;
+    font-size: 0.75em;
+    margin-top: 6px;
+    font-weight: 700;
+  }
+  .support-box {
+    background: linear-gradient(135deg, #128c7e, #25d366);
+    border-radius: 14px;
+    padding: 20px;
+    text-align: center;
+    margin-top: 10px;
+  }
+  .support-box a {
+    color: #fff;
+    font-weight: 700;
+    font-size: 1.15em;
+    text-decoration: none;
+  }
+  footer {
+    text-align: center;
+    padding: 30px 20px;
+    color: #6a7590;
+    font-size: 0.85em;
+    border-top: 1px solid #2a3550;
+  }
+@keyframes pulse-glow { 0%,100%{transform:scale(1);text-shadow:0 0 0 rgba(255,80,80,0)} 50%{transform:scale(1.06);text-shadow:0 0 18px rgba(255,80,80,.8)} }
+</style>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "SoftwareApplication",
+  "name": "ZAD Mobile POS",
+  "applicationCategory": "BusinessApplication",
+  "operatingSystem": "Android, Windows",
+  "description": "تطبيق كاشير ونقطة بيع احترافي للمحلات التجارية يعمل بدون إنترنت، مناسب للجزائر وباقي الدول العربية",
+  "offers": {
+    "@type": "Offer",
+    "price": "850",
+    "priceCurrency": "DZD",
+    "availability": "https://schema.org/InStock"
+  },
+  "inLanguage": "ar",
+  "countryOfOrigin": {
+    "@type": "Country",
+    "name": "Algeria"
+  }
+}
+</script>
+</head>
+<body>
+
+<div class="stars"></div>
+<div class="stars2"></div>
+
+<header></header>
+
+<main>
+
+  <div class="offer-countdown-box">
+<div style="text-align:center;background:linear-gradient(135deg,#1a2f6b,#3d2f9e);border-radius:16px;padding:16px;margin-bottom:14px">
+<p style="font-size:1.15em;font-weight:700;color:#fff;margin:0 0 6px">🎉 ألف مبروك لـ 1000 زبون وضعوا ثقتهم فينا!</p>
+<p style="color:#cde;margin:0">شكراً لكم، ويكثر خيركم إن شاء الله مع ZAD 🙏</p>
+</div>
+    <div class="offer-title" style="font-size:1.25em;animation:pulse-glow 1.5s ease-in-out infinite">⚡ سارعوا، ما زالت أمامكم فرصة خصم 50%!</div>
+    <div class="countdown-title">⏰ العرض ينتهي خلال</div>
+    <div class="countdown-timer" id="countdown">
+      <div class="countdown-unit"><span id="cd-days">00</span><small>يوم</small></div>
+      <div class="countdown-sep">:</div>
+      <div class="countdown-unit"><span id="cd-hours">00</span><small>ساعة</small></div>
+      <div class="countdown-sep">:</div>
+      <div class="countdown-unit"><span id="cd-minutes">00</span><small>دقيقة</small></div>
+      <div class="countdown-sep">:</div>
+      <div class="countdown-unit"><span id="cd-seconds">00</span><small>ثانية</small></div>
+    </div>
+  </div>
+
+  <div class="app-name-block">
+    <h1>ZAD Mobile POS</h1>
+    <p class="app-tagline">تطبيق كاشير ونقطة بيع احترافي للمحلات التجارية</p>
+  </div>
+
+  <a class="cta" href="https://github.com/tarikesahihe-hub/zad-pos-releases/releases/latest/download/app-release.apk">
+    <span class="blink-icon">📥</span> تحميل النسخة المجانية لأندرويد
+  </a>
+
+  <a class="cta" style="background:linear-gradient(135deg,#1a2f6b,#3d2f9e);" href="https://github.com/tarikesahihe-hub/zad-pos-releases/releases/latest/download/zad-pos-windows.zip">
+    <span class="blink-icon">💻</span> تحميل النسخة المجانية لـ Windows
+  </a>
+
+  <button class="share-btn" onclick="shareApp()">
+    <span class="blink-icon">📤</span> شارك التطبيق مع تجار الحي
+  </button>
+
+<section class="buy-steps" id="buy">
+<style>
+.buy-steps{max-width:720px;margin:32px auto;padding:0 16px}
+.buy-steps h2{text-align:center;margin-bottom:6px}
+.buy-sub{text-align:center;color:#9fb3d9;margin-bottom:18px}
+.buy-grid{display:grid;gap:12px}
+.buy-step{display:flex;gap:14px;align-items:flex-start;background:#0f1633;border:1px solid #2a3550;border-radius:16px;padding:16px}
+.buy-num{flex:0 0 38px;height:38px;border-radius:50%;background:#7c5cff;color:#fff;font-weight:700;display:flex;align-items:center;justify-content:center}
+.buy-step b{display:block;margin-bottom:4px}
+.buy-step span{color:#9fb3d9;font-size:.95em}
+.buy-rip{direction:ltr;text-align:center;background:#0a0e27;border:1px dashed #7c5cff;border-radius:10px;padding:8px;margin-top:8px;font-family:monospace;color:#fff;user-select:all}
+.buy-btn{display:block;text-align:center;margin:22px auto 0;max-width:420px;background:linear-gradient(135deg,#2aa7e0,#7c5cff);color:#fff;text-decoration:none;font-weight:700;padding:16px;border-radius:14px}
+.buy-note{text-align:center;color:#9fb3d9;font-size:.85em;margin-top:10px}
+.buy-note a{color:#3cdc96}
+</style>
+<h2>🛒 كيف تشتري وتفعّل رخصتك؟</h2>
+<p class="buy-sub">3 خطوات بسيطة، بدون بطاقة بنكية</p>
+<div class="buy-grid">
+<div class="buy-step"><div class="buy-num">1</div><div><b>حوّل ثمن الباقة</b><span>عبر بريدي موب أو CCP إلى الحساب التالي:</span><div class="buy-rip" style="display:flex;align-items:center;justify-content:space-between;gap:10px">RIP: 00799999001952309894<span onclick="var m=this.nextElementSibling;navigator.clipboard.writeText('00799999001952309894').then(function(){m.style.display='inline';setTimeout(function(){m.style.display='none'},2000)})" style="cursor:pointer;font-size:1.3em">📋</span><span class="copy-msg" style="display:none;color:#3cdc96;font-size:.8em">تم النسخ ✓</span></div></div></div>
+<div class="buy-step"><div class="buy-num">2</div><div><b>أرسل وصل الدفع</b><span>صوّر الوصل وأرسله لبوت تيليجرام مع اسمك ورقم هاتفك والباقة (أندرويد / ويندوز / الحزمة).</span></div></div>
+<div class="buy-step"><div class="buy-num">3</div><div><b>استلم مفتاح التفعيل</b><span>بعد التأكيد يصلك المفتاح في تيليجرام، أدخله في التطبيق ويرتبط بجهازك.</span></div></div>
+</div>
+<a class="buy-btn" href="https://t.me/zad_pos_activation_bot" target="_blank" rel="noopener">📩 أرسل وصل الدفع على تيليجرام</a>
+<p style="text-align:center;color:#9fb3d9;margin:14px 0">— أو —</p>
+<a class="buy-btn" href="https://wa.me/213670694322" target="_blank" rel="noopener" style="background:linear-gradient(135deg,#25D366,#128C7E)">📱 أرسل وصل الدفع على واتساب</a>
+<p class="buy-note">من خارج الجزائر؟ تواصل عبر <a href="https://wa.me/213670694322">واتساب</a></p>
+</section>
+  <div class="intro">
+    <p>ما ستراه هنا ليس مجرد تطبيق آخر، بل طريقة مختلفة تماماً لتسيير تجارتك من هاتفك أو حاسوبك. ZAD Mobile POS هو نظام كاشير ونقطة بيع متكامل يعمل على أندرويد وWindows بدون الحاجة إلى اتصال بالإنترنت، صُمم ليغطي احتياجات البقالات والملابس والمطاعم والمقاهي ومحلات قطع الغيار والإلكترونيات في الجزائر وباقي الدول العربية.</p>
+  </div>
+
+
+  <div class="warn-box">
+    <strong>🛡️ لتجاوز تحذير التثبيت:</strong><br>
+    التطبيق خارج متجر Google Play، لذا يظهر هذا التحذير الاعتيادي. اضغط على "تفاصيل أكثر" ثم اختر "التثبيت على أي حال". التطبيق آمن ومضمون 100% 🌟🔒
+  </div>
+
+  <section>
+    <h2>💡 ماذا يقدم لك ZAD Mobile POS؟</h2>
+    <ul class="features">
+      <li><strong>عمل كامل بدون إنترنت:</strong> إدارة المبيعات والمخزون والفواتير محلياً على جهازك، مناسب للمحلات في المناطق ذات التغطية الضعيفة.</li>
+      <li><strong>💻 تطبيق Windows حقيقي:</strong> يعمل أيضاً كتطبيق سطح مكتب كامل على الحاسوب، بجانب نسخة الأندرويد.</li>
+      <li><strong>⚖️ البيع بالوزن:</strong> دعم كامل لبيع المنتجات بالكيلوغرام (فواكه جافة، حبوب، وغيرها).</li>
+      <li><strong>🏷️ تسعير 3 مستويات:</strong> تفصيل، نصف جملة، وجملة — لكل منتج على حدة.</li>
+      <li><strong>كاشير وسلة بيع ذكية:</strong> قراءة الباركود مباشرة بكاميرا الهاتف، وإنشاء سلة بيع احترافية مع حساب الخصومات تلقائياً.</li>
+      <li><strong>فواتير احترافية:</strong> طباعة فورية عبر البلوتوث، أو مشاركة الفاتورة عبر واتساب.</li>
+      <li><strong>🕌 حساب الزكاة الشرعي:</strong> أداة مدمجة لحساب زكاة عروض التجارة.</li>
+      <li><strong>تقارير شاملة:</strong> متابعة المبيعات اليومية والأرباح مع تنبيهات المخزون المنخفض.</li>
+      <li><strong>📖 دليل استخدام شامل:</strong> شرح مفصل داخل التطبيق بثلاث لغات (عربي، فرنسي، إنجليزي).</li>
+      <li><strong>تحديثات ودعم مجاني:</strong> رخصة مدى الحياة مع تحديثات مستمرة بدون أي مصاريف إضافية.</li>
+    </ul>
+  </section>
+
+  <section>
+    <h2>🏪 مصمم لجميع الأنشطة التجارية</h2>
+    <div class="chips">
+      <span class="chip">البقالات والسوبرماركت</span>
+      <span class="chip">محلات الملابس والأحذية</span>
+      <span class="chip">الهواتف والإلكترونيات</span>
+      <span class="chip">قطع الغيار</span>
+      <span class="chip">مستحضرات التجميل</span>
+      <span class="chip">المطاعم والمقاهي</span>
+      <span class="chip">المخابز والحلويات</span>
+      <span class="chip">المكتبات</span>
+      <span class="chip">الخضر والفواكه</span>
+    </div>
+  </section>
+
+  <section>
+    <h2>🚀 كيفية البدء مع ZAD Mobile POS</h2>
+    <ol class="steps">
+      <li>اضغط على زر التحميل أعلاه لتثبيت ZAD Mobile POS على هاتفك أو حاسوبك.</li>
+      <li>افتح التطبيق مباشرة — يبدأ العمل فوراً بلا أي رمز، مع تجربة كاملة لمدة 48 ساعة.</li>
+      <li>أضف منتجاتك ومخزونك وابدأ في تسجيل المبيعات وطباعة الفواتير فوراً بدون إنترنت.</li>
+      <li>بنهاية الـ48 ساعة التجريبية اختر رخصتك المناسبة لتفعيلها مدى الحياة. 🔥 خصم 50%!</li>
+    </ol>
+  </section>
+
+  <a class="cta" href="https://github.com/tarikesahihe-hub/zad-pos-releases/releases/latest/download/app-release.apk">
+    <span class="blink-icon">🚀</span> حمّل ZAD Mobile POS الآن
+  </a>
+
+  <section>
+    <h2>💰 عرض الإطلاق — خصمين مع بعض</h2>
+    <p style="text-align:center; margin-bottom:16px; color:#9fb3d9;">🔥 خصم 50% لمدة شهر كامل (20 سبتمبر - 20 أكتوبر 2026) + خصم إضافي لأول 1000 زبون فقط — رخصة مدى الحياة بدون أي اشتراكات</p>
+    <div class="pricing">
+      <div class="price-card">
+        <div>📱 أندرويد — رخصة واحدة</div>
+        <div class="old-price">2000 دج</div>
+        <div class="mid-price" style="background:linear-gradient(135deg,#ff416c,#ff4b2b);color:#fff;font-weight:700;padding:6px 14px;border-radius:20px;display:inline-block;text-decoration:none">🔥 خصم 50%</div>
+        <div class="amount">1000 دج</div>
+        <div class="intl">🌍 5$ خارج الجزائر</div>
+      </div>
+      <div class="price-card">
+        <div>📱 أندرويد — رخصتين</div>
+        <div class="old-price">3000 دج</div>
+        <div class="mid-price" style="background:linear-gradient(135deg,#ff416c,#ff4b2b);color:#fff;font-weight:700;padding:6px 14px;border-radius:20px;display:inline-block;text-decoration:none">🔥 خصم 50%</div>
+        <div class="amount">1500 دج</div>
+        <div class="intl">🌍 10$ خارج الجزائر</div>
+      </div>
+      <div class="price-card">
+        <div>💻 ويندوز — رخصة واحدة</div>
+        <div class="old-price">3000 دج</div>
+        <div class="mid-price" style="background:linear-gradient(135deg,#ff416c,#ff4b2b);color:#fff;font-weight:700;padding:6px 14px;border-radius:20px;display:inline-block;text-decoration:none">🔥 خصم 50%</div>
+        <div class="amount">1500 دج</div>
+        <div class="intl">🌍 10$ خارج الجزائر</div>
+      </div>
+      <div class="price-card">
+        <div>🎁 الحزمة: 2 ويندوز + 1 أندرويد</div>
+        <div class="old-price">5000 دج</div>
+        <div class="mid-price" style="background:linear-gradient(135deg,#ff416c,#ff4b2b);color:#fff;font-weight:700;padding:6px 14px;border-radius:20px;display:inline-block;text-decoration:none">🔥 خصم 50%</div>
+        <div class="amount">2500 دج</div>
+        <div class="intl">🌍 15$ خارج الجزائر</div>
+      </div>
+    </div>
+    <p style="text-align:center; margin-top:16px; color:#6fcf97;">🎁 48 ساعة تجربة مجانية بالكامل قبل الشراء</p>
+  </section>
+
+  <section>
+    <h2>📞 للدعم الفني</h2>
+    <div class="support-box">
+      <a href="https://wa.me/213670694322">📱 0670 69 43 22 — واتساب</a>
+      <p style="margin-top:8px; color:#eafff5;">متاح للرد على استفساراتكم وطلبات التفعيل</p>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <strong>ZAD Mobile POS</strong> — بسيط في الاستخدام، قوي في التسيير، عالمي في الطموح.<br>
+  تطبيق كاشير ونقطة بيع لأندرويد وWindows — رخصة مدى الحياة بدون اشتراكات.<br>
+  © 2026 ZAD Mobile POS. جميع الحقوق محفوظة.
+</footer>
+
+<script>
+  var countdownDate = new Date("2026-10-20T23:59:59+01:00").getTime();
+  var timerInterval = setInterval(function () {
+    var now = new Date().getTime();
+    var distance = countdownDate - now;
+    if (distance < 0) {
+      document.getElementById('countdown').innerHTML =
+        '<div style="font-size:1.3em;color:#c9b6ff;font-weight:700;">انتهى العرض</div>';
+      clearInterval(timerInterval);
+      return;
+    }
+    var days = Math.floor(distance / (1000 * 60 * 60 * 24));
+    var hours = Math.floor((distance % (1000 * 60 * 60 * 24)) / (1000 * 60 * 60));
+    var minutes = Math.floor((distance % (1000 * 60 * 60)) / (1000 * 60));
+    var seconds = Math.floor((distance % (1000 * 60)) / 1000);
+    document.getElementById('cd-days').textContent = String(days).padStart(2, '0');
+    document.getElementById('cd-hours').textContent = String(hours).padStart(2, '0');
+    document.getElementById('cd-minutes').textContent = String(minutes).padStart(2, '0');
+    document.getElementById('cd-seconds').textContent = String(seconds).padStart(2, '0');
+  }, 1000);
+
+  // === عدّل هذين الرقمين فقط بعد كل عملية بيع ===
+  var REMAINING = { android: 0, windows: 0 };
+  document.querySelectorAll('.remaining-count').forEach(function (el) {
+    var platform = el.getAttribute('data-platform');
+    el.textContent = REMAINING[platform] !== undefined ? REMAINING[platform] : '';
+  });
+
+  function shareApp() {
+    var shareData = {
+      title: 'ZAD Mobile POS',
+      text: '🔥 تطبيق كاشير ونقطة بيع بدون إنترنت لأندرويد وWindows — خصم 50%!',
+      url: 'https://tarikesahihe-hub.github.io/zad-landing/'
+    };
+    if (navigator.share) {
+      navigator.share(shareData).catch(function () {});
+    } else {
+      var text = encodeURIComponent(shareData.text + ' ' + shareData.url);
+      window.open('https://wa.me/?text=' + text, '_blank');
+    }
+  }
+</script>
+</body>
+</html>
